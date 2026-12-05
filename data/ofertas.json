@@ -1,5 +1,53 @@
 [
   {
+    "id": "55411268398",
+    "nome": "Kit Mini Potes Herméticos 60 150 ml Congelar Papinha Porta Leite Frutas c/2/4/6/8",
+    "preco": 12.97,
+    "preco_original": 41.84,
+    "desconto": 69,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mtzmw00vpzpf67",
+    "nota": 4.8,
+    "vendas": 2546,
+    "comissao": 0.03,
+    "loja": "Reese Home",
+    "link": "https://s.shopee.com.br/BVv3RmWA0",
+    "produto_url": "https://shopee.com.br/product/1429012959/55411268398",
+    "categoria": "pote hermetico",
+    "postado_em": "2026-12-05T16:35:22.232670-03:00"
+  },
+  {
+    "id": "42982612738",
+    "nome": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
+    "preco": 28.99,
+    "preco_original": 93.52,
+    "desconto": 69,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16",
+    "nota": 4.7,
+    "vendas": 3890,
+    "comissao": 0.1,
+    "loja": "Classica Store",
+    "link": "https://s.shopee.com.br/8AYCa9504c",
+    "produto_url": "https://shopee.com.br/product/318542073/42982612738",
+    "categoria": "blusa feminina",
+    "postado_em": "2026-12-05T16:35:22.232670-03:00"
+  },
+  {
+    "id": "19997628648",
+    "nome": "Sandálias Feminina Salto Baixo Rasteirinha Ortopedica",
+    "preco": 14.99,
+    "preco_original": 49.97,
+    "desconto": 70,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mniwx4cch91e0b",
+    "nota": 4.8,
+    "vendas": 4868,
+    "comissao": 0.03,
+    "loja": "Poly.Shoes",
+    "link": "https://s.shopee.com.br/80EmNpny1T",
+    "produto_url": "https://shopee.com.br/product/632266048/19997628648",
+    "categoria": "sandalia feminina",
+    "postado_em": "2026-12-05T16:35:22.232670-03:00"
+  },
+  {
     "id": "58203349918",
     "nome": "Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva",
     "preco": 32.99,
@@ -752,22 +800,6 @@
     "postado_em": "2026-11-28T06:05:07.898199-03:00"
   },
   {
-    "id": "42982612738",
-    "nome": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
-    "preco": 28.99,
-    "preco_original": 93.52,
-    "desconto": 69,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16",
-    "nota": 4.7,
-    "vendas": 4278,
-    "comissao": 0.1,
-    "loja": "Classica Store",
-    "link": "https://s.shopee.com.br/60TW8eCNHO",
-    "produto_url": "https://shopee.com.br/product/318542073/42982612738",
-    "categoria": "blusa feminina",
-    "postado_em": "2026-11-28T06:05:07.898199-03:00"
-  },
-  {
     "id": "58214755898",
     "nome": "Kit 3 Quadros Decorativos Geometria Abstrata Estilo zen Moderno Decoração Artística Para Sala de Estar e Quarto",
     "preco": 18.99,
@@ -781,22 +813,6 @@
     "link": "https://s.shopee.com.br/3VmAn5lDVM",
     "produto_url": "https://shopee.com.br/product/1476709702/58214755898",
     "categoria": "quadro decorativo",
-    "postado_em": "2026-11-28T00:30:43.145781-03:00"
-  },
-  {
-    "id": "19997628648",
-    "nome": "Sandálias Feminina Salto Baixo Rasteirinha Ortopedica",
-    "preco": 14.99,
-    "preco_original": 49.97,
-    "desconto": 70,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mniwx4cch91e0b",
-    "nota": 4.8,
-    "vendas": 4123,
-    "comissao": 0.03,
-    "loja": "Poly.Shoes",
-    "link": "https://s.shopee.com.br/4B1raJUzy4",
-    "produto_url": "https://shopee.com.br/product/632266048/19997628648",
-    "categoria": "sandalia feminina",
     "postado_em": "2026-11-28T00:30:43.145781-03:00"
   },
   {
@@ -942,21 +958,5 @@
     "produto_url": "https://shopee.com.br/product/987926846/58219734501",
     "categoria": "quadro decorativo",
     "postado_em": "2026-11-26T00:46:20.093834-03:00"
-  },
-  {
-    "id": "55411268398",
-    "nome": "Kit Mini Potes Herméticos 60 150 ml Congelar Papinha Porta Leite Frutas c/2/4/6/8",
-    "preco": 12.99,
-    "preco_original": 41.9,
-    "desconto": 69,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mtzmw00vpzpf67",
-    "nota": 4.8,
-    "vendas": 2525,
-    "comissao": 0.03,
-    "loja": "Reese Home",
-    "link": "https://s.shopee.com.br/5VXBWt7eGu",
-    "produto_url": "https://shopee.com.br/product/1429012959/55411268398",
-    "categoria": "pote hermetico",
-    "postado_em": "2026-11-25T17:41:34.429136-03:00"
   }
 ]
