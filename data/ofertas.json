@@ -1,5 +1,53 @@
 [
   {
+    "id": "58203349918",
+    "nome": "Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva",
+    "preco": 32.99,
+    "preco_original": 126.88,
+    "desconto": 74,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0",
+    "nota": 4.9,
+    "vendas": 3203,
+    "comissao": 0.08,
+    "loja": "Tengfei Importadora",
+    "link": "https://s.shopee.com.br/4fyJjffkBs",
+    "produto_url": "https://shopee.com.br/product/1424278396/58203349918",
+    "categoria": "sandalia feminina",
+    "postado_em": "2026-12-05T06:23:06.650008-03:00"
+  },
+  {
+    "id": "52908490120",
+    "nome": "Bastão de Sombra com Textura Suave, Fácil de Misturar, Longa Duração, Impermeável e Portátil para Maquiagem dos Olhos",
+    "preco": 14.29,
+    "preco_original": 68.05,
+    "desconto": 79,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
+    "nota": 4.7,
+    "vendas": 4556,
+    "comissao": 0.13,
+    "loja": "Choice Oficial",
+    "link": "https://s.shopee.com.br/4LLTL3P4Qf",
+    "produto_url": "https://shopee.com.br/product/1006215031/52908490120",
+    "categoria": "maquiagem",
+    "postado_em": "2026-12-05T06:23:06.650008-03:00"
+  },
+  {
+    "id": "52807406192",
+    "nome": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Trançada Couro PU Vegan, Clutch Noite Balada Casamento Alça Ajustáve",
+    "preco": 69.98,
+    "preco_original": 699.8,
+    "desconto": 90,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mwaxz4a3vx1da5",
+    "nota": 5.0,
+    "vendas": 2509,
+    "comissao": 0.09,
+    "loja": "Romantic Crown.02",
+    "link": "https://s.shopee.com.br/40icwR99ZW",
+    "produto_url": "https://shopee.com.br/product/1198407784/52807406192",
+    "categoria": "bolsa feminina",
+    "postado_em": "2026-12-05T06:23:06.650008-03:00"
+  },
+  {
     "id": "22693513091",
     "nome": "ROMANTIC CROWN Boisa de Ombro Feminino com Alça Ajustável, Bolsa Feminina Elegante com Couro Sintetico Preto, Presente",
     "preco": 69.98,
@@ -720,22 +768,6 @@
     "postado_em": "2026-11-28T06:05:07.898199-03:00"
   },
   {
-    "id": "58203349918",
-    "nome": "Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva",
-    "preco": 32.99,
-    "preco_original": 126.88,
-    "desconto": 74,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0",
-    "nota": 4.9,
-    "vendas": 3882,
-    "comissao": 0.08,
-    "loja": "Tengfei Importadora",
-    "link": "https://s.shopee.com.br/3g5bMM7zOK",
-    "produto_url": "https://shopee.com.br/product/1424278396/58203349918",
-    "categoria": "sandalia feminina",
-    "postado_em": "2026-11-28T06:05:07.898199-03:00"
-  },
-  {
     "id": "58214755898",
     "nome": "Kit 3 Quadros Decorativos Geometria Abstrata Estilo zen Moderno Decoração Artística Para Sala de Estar e Quarto",
     "preco": 18.99,
@@ -765,22 +797,6 @@
     "link": "https://s.shopee.com.br/4B1raJUzy4",
     "produto_url": "https://shopee.com.br/product/632266048/19997628648",
     "categoria": "sandalia feminina",
-    "postado_em": "2026-11-28T00:30:43.145781-03:00"
-  },
-  {
-    "id": "52807406192",
-    "nome": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Trançada Couro PU Vegan, Clutch Noite Balada Casamento Alça Ajustáve",
-    "preco": 69.98,
-    "preco_original": 699.8,
-    "desconto": 90,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-msxmjc87thc46e",
-    "nota": 5.0,
-    "vendas": 2403,
-    "comissao": 0.09,
-    "loja": "Romantic Crown.02",
-    "link": "https://s.shopee.com.br/114poUPw71",
-    "produto_url": "https://shopee.com.br/product/1198407784/52807406192",
-    "categoria": "bolsa feminina",
     "postado_em": "2026-11-28T00:30:43.145781-03:00"
   },
   {
@@ -829,22 +845,6 @@
     "link": "https://s.shopee.com.br/3g5ZPfPrIq",
     "produto_url": "https://shopee.com.br/product/325008325/20097082290",
     "categoria": "cesto roupa",
-    "postado_em": "2026-11-27T00:47:39.929614-03:00"
-  },
-  {
-    "id": "52908490120",
-    "nome": "Bastão de Sombra com Textura Suave, Fácil de Misturar, Longa Duração, Impermeável e Portátil para Maquiagem dos Olhos",
-    "preco": 14.29,
-    "preco_original": 68.05,
-    "desconto": 79,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
-    "nota": 4.7,
-    "vendas": 4314,
-    "comissao": 0.13,
-    "loja": "Choice Oficial",
-    "link": "https://s.shopee.com.br/4VegPC9Pz6",
-    "produto_url": "https://shopee.com.br/product/1006215031/52908490120",
-    "categoria": "maquiagem",
     "postado_em": "2026-11-27T00:47:39.929614-03:00"
   },
   {
