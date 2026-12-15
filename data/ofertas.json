@@ -1,5 +1,37 @@
 [
   {
+    "id": "20097082290",
+    "nome": "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso",
+    "preco": 54.9,
+    "preco_original": 189.31,
+    "desconto": 71,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mw7n803ynh1f17",
+    "nota": 4.9,
+    "vendas": 1984,
+    "comissao": 0.12,
+    "loja": "Na Web Group De Marcas",
+    "link": "https://s.shopee.com.br/4fyZeiPvIF",
+    "produto_url": "https://shopee.com.br/product/325008325/20097082290",
+    "categoria": "cesto roupa",
+    "postado_em": "2026-12-15T05:56:00.219439-03:00"
+  },
+  {
+    "id": "22293819343",
+    "nome": "Potes Herméticos Porta Mantimentos Vidro Retangular Kit 3 4 5 6 10 12 Un 370 640 1040ml Marmita GP Home",
+    "preco": 53.3,
+    "preco_original": 190.36,
+    "desconto": 72,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me61wzcefx8h10",
+    "nota": 4.9,
+    "vendas": 2091,
+    "comissao": 0.03,
+    "loja": "GP HOME",
+    "link": "https://s.shopee.com.br/7AfudJ2j2G",
+    "produto_url": "https://shopee.com.br/product/1270189717/22293819343",
+    "categoria": "potes vidro",
+    "postado_em": "2026-12-15T05:56:00.219439-03:00"
+  },
+  {
     "id": "58201523970",
     "nome": "Tapete de Banheiro Absorvente Antiderrapante Secagem Rápida",
     "preco": 13.99,
@@ -768,22 +800,6 @@
     "postado_em": "2026-12-06T16:34:55.203387-03:00"
   },
   {
-    "id": "22293819343",
-    "nome": "Potes Herméticos Porta Mantimentos Vidro Retangular Kit 3 4 5 6 10 12 Un 370 640 1040ml Marmita GP Home",
-    "preco": 54.9,
-    "preco_original": 189.31,
-    "desconto": 71,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me61wzcefx8h10",
-    "nota": 4.9,
-    "vendas": 1856,
-    "comissao": 0.12,
-    "loja": "GP HOME",
-    "link": "https://s.shopee.com.br/3g5oojNJHY",
-    "produto_url": "https://shopee.com.br/product/1270189717/22293819343",
-    "categoria": "potes vidro",
-    "postado_em": "2026-12-06T16:34:55.203387-03:00"
-  },
-  {
     "id": "20899598197",
     "nome": "Tênis Infantil Calce Facil Masculino Bevolo Calçados.",
     "preco": 19.9,
@@ -942,21 +958,5 @@
     "produto_url": "https://shopee.com.br/product/1795268131/58258562285",
     "categoria": "utensilios cozinha",
     "postado_em": "2026-12-02T06:23:31.607188-03:00"
-  },
-  {
-    "id": "58270614501",
-    "nome": "Organizador de sacolas de compras Bolsa Plástico Para Armazenamento De Sacolas De Cozinha Com Gancho",
-    "preco": 9.99,
-    "preco_original": 34.45,
-    "desconto": 71,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-muczzbyz84jka2",
-    "nota": 4.6,
-    "vendas": 3753,
-    "comissao": 0.13,
-    "loja": "Excelente! Variedades",
-    "link": "https://s.shopee.com.br/qlUBzFJoz",
-    "produto_url": "https://shopee.com.br/product/1934075735/58270614501",
-    "categoria": "organizador cozinha",
-    "postado_em": "2026-11-30T21:23:13.058795-03:00"
   }
 ]
