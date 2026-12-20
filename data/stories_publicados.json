@@ -1,21 +1,5 @@
 [
   {
-    "id": "22993817264",
-    "arquivo": "docs/stories/22993817264.jpg",
-    "nome": "Bolsa Feminina Baú Transversal Média com Lenço Alça Tiracolo Estruturada e Espaç",
-    "criado_em": "2026-11-14T14:22:56.535146-03:00",
-    "media_id": "18120208517594125",
-    "publicado_em": "2026-11-14T14:23:01.540051-03:00"
-  },
-  {
-    "id": "58219758146",
-    "arquivo": "docs/stories/58219758146.jpg",
-    "nome": "Conjunto Fitness Feminino Poliamida Top Biquíni Duplo Shorts com Bolso Cós Alto ",
-    "criado_em": "2026-11-14T14:22:56.938532-03:00",
-    "media_id": "18106877198636273",
-    "publicado_em": "2026-11-14T14:23:01.540051-03:00"
-  },
-  {
     "id": "52660324546",
     "arquivo": "docs/stories/52660324546.jpg",
     "nome": "Blusa Manga 3/4 Feminina Elegante Casual Detalhe em V Moda Evangica Duna Social ",
@@ -1602,5 +1586,21 @@
     "criado_em": "2026-12-20T13:24:35.164931-03:00",
     "media_id": "18152368345569286",
     "publicado_em": "2026-12-20T13:24:38.647827-03:00"
+  },
+  {
+    "id": "21597521564",
+    "arquivo": "docs/stories/21597521564.jpg",
+    "nome": "Kit 10 ou 5 Potes Vidro Hermético 640ml Retangular 4 Travas Marmita Premium",
+    "criado_em": "2026-12-20T17:47:47.065122-03:00",
+    "media_id": "18125701306988337",
+    "publicado_em": "2026-12-20T17:47:50.799003-03:00"
+  },
+  {
+    "id": "22298254865",
+    "arquivo": "docs/stories/22298254865.jpg",
+    "nome": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
+    "criado_em": "2026-12-20T17:47:47.240262-03:00",
+    "media_id": "18234322507331912",
+    "publicado_em": "2026-12-20T17:47:50.799003-03:00"
   }
 ]
