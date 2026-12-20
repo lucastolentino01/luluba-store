@@ -1,5 +1,37 @@
 [
   {
+    "id": "22494810522",
+    "nome": "Tapete Absorvente Secagem Rápida Antiderrapante de Banheiro/Porta",
+    "preco": 11.99,
+    "preco_original": 99.92,
+    "desconto": 88,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjy4ov0jjugz1b",
+    "nota": 4.8,
+    "vendas": 2260,
+    "comissao": 0.03,
+    "loja": "NOVASHOP_BRASIL",
+    "link": "https://s.shopee.com.br/6L6vTLfQAj",
+    "produto_url": "https://shopee.com.br/product/1170622375/22494810522",
+    "categoria": "tapete banheiro",
+    "postado_em": "2026-12-20T03:46:38.956428-03:00"
+  },
+  {
+    "id": "58210104632",
+    "nome": "1/2/3/4 Suportes Organizadores De Metal Para Banheiro E Cozinha Rack De Parede Prateleira Porta Shampoo",
+    "preco": 10.58,
+    "preco_original": 96.18,
+    "desconto": 89,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mpf8btxmai2u62",
+    "nota": 4.8,
+    "vendas": 3674,
+    "comissao": 0.03,
+    "loja": "CASA  HOME",
+    "link": "https://s.shopee.com.br/40j0h3b6W1",
+    "produto_url": "https://shopee.com.br/product/1739671384/58210104632",
+    "categoria": "organizador banheiro",
+    "postado_em": "2026-12-20T03:46:38.956428-03:00"
+  },
+  {
     "id": "22994820028",
     "nome": "Suporte Organizador de Parede Adesivo Alta Resistência para Shampoo Banheiro e Cozinha",
     "preco": 11.98,
@@ -926,37 +958,5 @@
     "produto_url": "https://shopee.com.br/product/1198407784/23497594302",
     "categoria": "bolsa feminina",
     "postado_em": "2026-12-13T23:41:14.084987-03:00"
-  },
-  {
-    "id": "22399165371",
-    "nome": "Tapete para Banheiro Secagem Rápida Antiaderente Antiderrapante Absorve Água Saída de Box Lavável",
-    "preco": 11.99,
-    "preco_original": 92.23,
-    "desconto": 87,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrw13exsym1010",
-    "nota": 4.9,
-    "vendas": 952,
-    "comissao": 0.03,
-    "loja": "NOVASHOP_BRASIL",
-    "link": "https://s.shopee.com.br/9AQx0Lk9sg",
-    "produto_url": "https://shopee.com.br/product/1170622375/22399165371",
-    "categoria": "tapete banheiro",
-    "postado_em": "2026-12-13T23:41:14.084987-03:00"
-  },
-  {
-    "id": "42982612738",
-    "nome": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
-    "preco": 28.99,
-    "preco_original": 93.52,
-    "desconto": 69,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16",
-    "nota": 4.7,
-    "vendas": 3597,
-    "comissao": 0.1,
-    "loja": "Classica Store",
-    "link": "https://s.shopee.com.br/5AunRmrFOq",
-    "produto_url": "https://shopee.com.br/product/318542073/42982612738",
-    "categoria": "blusa feminina",
-    "postado_em": "2026-12-13T11:44:28.224116-03:00"
   }
 ]
