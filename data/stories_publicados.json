@@ -1,21 +1,5 @@
 [
   {
-    "id": "23497594302",
-    "arquivo": "docs/stories/23497594302.jpg",
-    "nome": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina ",
-    "criado_em": "2026-11-13T15:45:45.265352-03:00",
-    "media_id": "17916448623551018",
-    "publicado_em": "2026-11-13T15:45:49.534161-03:00"
-  },
-  {
-    "id": "58203349918",
-    "arquivo": "docs/stories/58203349918.jpg",
-    "nome": "Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva",
-    "criado_em": "2026-11-13T15:45:45.424012-03:00",
-    "media_id": "18442640242180505",
-    "publicado_em": "2026-11-13T15:45:49.534161-03:00"
-  },
-  {
     "id": "58263717737",
     "arquivo": "docs/stories/58263717737.jpg",
     "nome": "Vestido Feminino Midi Anarruga Elegante com Franzido e Fenda Lateral Elegante",
@@ -1602,5 +1586,21 @@
     "criado_em": "2026-12-19T17:34:22.335472-03:00",
     "media_id": "17981164254175795",
     "publicado_em": "2026-12-19T17:34:27.121665-03:00"
+  },
+  {
+    "id": "58250179553",
+    "arquivo": "docs/stories/58250179553.jpg",
+    "nome": "Tábua de Corte Dupla Face 4 em 1 Cru e Cozido Separados, Máquina de Moagem e Afi",
+    "criado_em": "2026-12-19T21:06:26.273404-03:00",
+    "media_id": "18132288314473294",
+    "publicado_em": "2026-12-19T21:06:41.074259-03:00"
+  },
+  {
+    "id": "58206634589",
+    "arquivo": "docs/stories/58206634589.jpg",
+    "nome": "Macaquinho Feminino Alcinha de Viscolcrya Curto Academia",
+    "criado_em": "2026-12-19T21:06:27.745434-03:00",
+    "media_id": "18122634344001507",
+    "publicado_em": "2026-12-19T21:06:41.074259-03:00"
   }
 ]
