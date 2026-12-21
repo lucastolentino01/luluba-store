@@ -1,21 +1,5 @@
 [
   {
-    "id": "58219031208",
-    "arquivo": "docs/stories/58219031208.jpg",
-    "nome": "Biquíni Verão Feminino Com Aro Calcinha Cavada Conjunto Praia Piscina Marquinha",
-    "criado_em": "2026-11-15T05:02:42.950457-03:00",
-    "media_id": "18116775287132629",
-    "publicado_em": "2026-11-15T05:02:47.644622-03:00"
-  },
-  {
-    "id": "22092986251",
-    "arquivo": "docs/stories/22092986251.jpg",
-    "nome": "Vestido Longo Feminino Multiformas para Festa, Casamento e Formatura",
-    "criado_em": "2026-11-15T05:02:43.602213-03:00",
-    "media_id": "18116891591033192",
-    "publicado_em": "2026-11-15T05:02:47.644622-03:00"
-  },
-  {
     "id": "46311869185",
     "arquivo": "docs/stories/46311869185.jpg",
     "nome": "Calça Jeans Cargo Wide Leg Feminina Cintura Alta Sem Elastano Bolsos Laterais",
@@ -1602,5 +1586,21 @@
     "criado_em": "2026-12-21T04:31:47.539864-03:00",
     "media_id": "17882791125633699",
     "publicado_em": "2026-12-21T04:31:50.885148-03:00"
+  },
+  {
+    "id": "58201523970",
+    "arquivo": "docs/stories/58201523970.jpg",
+    "nome": "Tapete de Banheiro Absorvente Antiderrapante Secagem Rápida",
+    "criado_em": "2026-12-21T17:33:01.822987-03:00",
+    "media_id": "17917156842590637",
+    "publicado_em": "2026-12-21T17:33:08.038279-03:00"
+  },
+  {
+    "id": "50414697649",
+    "arquivo": "docs/stories/50414697649.jpg",
+    "nome": "Kit 2 Saias Femininas Midi Caneladas com Cordão – Confortável e Casual",
+    "criado_em": "2026-12-21T17:33:03.215359-03:00",
+    "media_id": "18176111755461187",
+    "publicado_em": "2026-12-21T17:33:08.038279-03:00"
   }
 ]
