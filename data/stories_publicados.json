@@ -1,21 +1,5 @@
 [
   {
-    "id": "20699894484",
-    "arquivo": "docs/stories/20699894484.jpg",
-    "nome": "Sandalia Feminina Bloco Baixo Tamanco Salto Saltinho Médio Confortável Ajustável",
-    "criado_em": "2026-11-16T00:03:58.303227-03:00",
-    "media_id": "18034399961910558",
-    "publicado_em": "2026-11-16T00:04:03.625750-03:00"
-  },
-  {
-    "id": "18698032904",
-    "arquivo": "docs/stories/18698032904.jpg",
-    "nome": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores p",
-    "criado_em": "2026-11-16T00:03:58.467226-03:00",
-    "media_id": "18153469744556087",
-    "publicado_em": "2026-11-16T00:04:03.625750-03:00"
-  },
-  {
     "id": "23195153059",
     "arquivo": "docs/stories/23195153059.jpg",
     "nome": "Calça Feminina Wide Leg Pantalona Cintura Alta Preta Couro Ecológico Premium",
@@ -1602,5 +1586,21 @@
     "criado_em": "2026-12-22T04:44:55.919268-03:00",
     "media_id": "18666111664020515",
     "publicado_em": "2026-12-22T04:44:59.638796-03:00"
+  },
+  {
+    "id": "54206497779",
+    "arquivo": "docs/stories/54206497779.jpg",
+    "nome": "Porta Temperos Giratório 12 9 6 Potes Vidro Profissional Tampa Dosadora Suporte ",
+    "criado_em": "2026-12-22T15:16:16.402943-03:00",
+    "media_id": "17983245678173418",
+    "publicado_em": "2026-12-22T15:16:21.957325-03:00"
+  },
+  {
+    "id": "20699894484",
+    "arquivo": "docs/stories/20699894484.jpg",
+    "nome": "Sandalia Feminina Bloco Baixo Tamanco Salto Saltinho Médio Confortável Ajustável",
+    "criado_em": "2026-12-22T15:16:16.886471-03:00",
+    "media_id": "17893129290487021",
+    "publicado_em": "2026-12-22T15:16:21.957325-03:00"
   }
 ]
