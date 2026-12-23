@@ -1,21 +1,5 @@
 [
   {
-    "id": "23195153059",
-    "arquivo": "docs/stories/23195153059.jpg",
-    "nome": "Calça Feminina Wide Leg Pantalona Cintura Alta Preta Couro Ecológico Premium",
-    "criado_em": "2026-11-16T05:10:13.452457-03:00",
-    "media_id": "18094990334208980",
-    "publicado_em": "2026-11-16T05:10:16.115651-03:00"
-  },
-  {
-    "id": "58215900429",
-    "arquivo": "docs/stories/58215900429.jpg",
-    "nome": "Conjunto Masculino Jaqueta Calça Jogger Esportivo Academia Treino Fitness Invern",
-    "criado_em": "2026-11-16T05:10:13.524735-03:00",
-    "media_id": "17898338067611581",
-    "publicado_em": "2026-11-16T05:10:16.115651-03:00"
-  },
-  {
     "id": "20599569632",
     "arquivo": "docs/stories/20599569632.jpg",
     "nome": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor ",
@@ -1602,5 +1586,21 @@
     "criado_em": "2026-12-22T15:16:16.886471-03:00",
     "media_id": "17893129290487021",
     "publicado_em": "2026-12-22T15:16:21.957325-03:00"
+  },
+  {
+    "id": "23993832715",
+    "arquivo": "docs/stories/23993832715.jpg",
+    "nome": "Bacia Retrátil e Tábua de Corte Muito Útil Fácil de Guardar",
+    "criado_em": "2026-12-22T21:04:55.238379-03:00",
+    "media_id": "17877552645643693",
+    "publicado_em": "2026-12-22T21:05:13.318455-03:00"
+  },
+  {
+    "id": "58256810992",
+    "arquivo": "docs/stories/58256810992.jpg",
+    "nome": "1 ou 2 Suporte Banheiro Antiferrugem Adesivo Sem Furo Organizador Multiuso Na Pa",
+    "criado_em": "2026-12-22T21:04:55.450104-03:00",
+    "media_id": "18196923859408992",
+    "publicado_em": "2026-12-22T21:05:13.318455-03:00"
   }
 ]
