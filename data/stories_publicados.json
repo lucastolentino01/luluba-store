@@ -1,21 +1,5 @@
 [
   {
-    "id": "58210453351",
-    "arquivo": "docs/stories/58210453351.jpg",
-    "nome": "Organizador de Banheiro com Tampa Deslizante e Base Rotativa – 3 Espaços para Es",
-    "criado_em": "2026-11-22T21:30:54.226046-03:00",
-    "media_id": "17891230689622300",
-    "publicado_em": "2026-11-22T21:31:10.866756-03:00"
-  },
-  {
-    "id": "58201523970",
-    "arquivo": "docs/stories/58201523970.jpg",
-    "nome": "Tapete de Banheiro Absorvente Antiderrapante Secagem Rápida",
-    "criado_em": "2026-11-22T21:30:54.446585-03:00",
-    "media_id": "17992056990095389",
-    "publicado_em": "2026-11-23T06:20:46.361493-03:00"
-  },
-  {
     "id": "58219294276",
     "arquivo": "docs/stories/58219294276.jpg",
     "nome": "Potes Hermético de Vidro 370ml Tampa 4 Travas Retangular Marmitas Fitness Freeze",
@@ -1601,5 +1585,21 @@
     "criado_em": "2026-12-29T01:52:52.761883-03:00",
     "media_id": "18139486325506511",
     "publicado_em": "2026-12-29T01:52:56.696680-03:00"
+  },
+  {
+    "id": "23594087525",
+    "arquivo": "docs/stories/23594087525.jpg",
+    "nome": "Vestido Feminino Curto Festa de Alcinha Soltinho Conforto Leve Casual Fluido",
+    "criado_em": "2026-12-29T05:35:49.239188-03:00",
+    "media_id": "18084340820407452",
+    "publicado_em": "2026-12-29T05:35:52.936367-03:00"
+  },
+  {
+    "id": "58106275837",
+    "arquivo": "docs/stories/58106275837.jpg",
+    "nome": "Vestido Acinturado Longo Feminino Tomara Que Caia Verão Tropical Floral + Coquei",
+    "criado_em": "2026-12-29T05:35:49.591084-03:00",
+    "media_id": "18139949233663146",
+    "publicado_em": "2026-12-29T05:35:52.936367-03:00"
   }
 ]
