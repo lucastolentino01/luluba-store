@@ -1,21 +1,5 @@
 [
   {
-    "id": "58252881183",
-    "arquivo": "docs/stories/58252881183.jpg",
-    "nome": "Organizador Portátil De Mesa Cosmético Maquiagem Porta-escovas Batom Caixa Tubo",
-    "criado_em": "2026-11-25T01:34:19.463275-03:00",
-    "media_id": "18015265553989489",
-    "publicado_em": "2026-11-25T01:34:24.424515-03:00"
-  },
-  {
-    "id": "55158219383",
-    "arquivo": "docs/stories/55158219383.jpg",
-    "nome": "Roupas para Boneca de 30cm, Kit de Vestuário, Jaqueta de Pelúcia, Acessórios de ",
-    "criado_em": "2026-11-25T07:03:21.344650-03:00",
-    "media_id": "18129178987923453",
-    "publicado_em": "2026-11-25T07:03:26.068984-03:00"
-  },
-  {
     "id": "58255498231",
     "arquivo": "docs/stories/58255498231.jpg",
     "nome": "Sandália Macia Feminina Ideal Para Conforto Diário Leve",
@@ -1601,5 +1585,21 @@
     "criado_em": "2026-12-30T21:43:17.111034-03:00",
     "media_id": "18113730842365137",
     "publicado_em": "2026-12-30T21:43:33.041497-03:00"
+  },
+  {
+    "id": "22497323916",
+    "arquivo": "docs/stories/22497323916.jpg",
+    "nome": "Blusa Regata Feminina Alça Larga Grossa Duna Regata Lisa Básica Elegante",
+    "criado_em": "2026-12-31T05:11:29.658971-03:00",
+    "media_id": "18423650680094467",
+    "publicado_em": "2026-12-31T05:11:33.686799-03:00"
+  },
+  {
+    "id": "29943046593",
+    "arquivo": "docs/stories/29943046593.jpg",
+    "nome": "Kimono Praia Feminino Renda Bordada Manga Sino Cordão Ajustável | Saída de Praia",
+    "criado_em": "2026-12-31T05:11:29.975987-03:00",
+    "media_id": "18344688007302712",
+    "publicado_em": "2026-12-31T05:11:33.686799-03:00"
   }
 ]
